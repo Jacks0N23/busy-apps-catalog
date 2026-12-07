@@ -15,3 +15,8 @@ screenshots:
 back_screenshots:
   - screenshots/back-2.png
   - screenshots/back-3.png
+controls:
+  start: "Reads everything from Railway again now"
+  encoder: "Turn to switch views: deploys, money, resources"
+  ok: "Shows the next service; closes a banner"
+  back: "Exits the app"
