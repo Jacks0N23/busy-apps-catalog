@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Jacks0N23/busybar-quiz-night.git
-    commit_sha: 0b0c32e8d9cd8415506ad090b4bf208cdee01e40
+    commit_sha: decc14144cbbe723ff71d52615d2d611904b3154
 category: games
 short_description: "A pub quiz on one bar: two players buzz in, the host sees the answers on the back. Solo and offline too."
 description: "@CATALOG.md"
