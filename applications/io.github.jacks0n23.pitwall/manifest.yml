@@ -18,3 +18,8 @@ back_screenshots:
   - screenshots/back-1.png
   - screenshots/back-2.png
   - screenshots/back-3.png
+controls:
+  start: "Back to the countdown to the next session"
+  encoder: "Scrolls the standings or the race result"
+  ok: "Next page: next session, drivers, teams, last race"
+  back: "Back to the countdown; on the countdown, quits the app"
