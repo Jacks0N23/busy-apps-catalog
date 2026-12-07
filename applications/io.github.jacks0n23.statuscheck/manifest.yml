@@ -1,0 +1,18 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Jacks0N23/busybar-status-check.git
+    commit_sha: adb6e467a5e4ac5d018de301757e97b3e1236ad5
+category: dev-monitoring
+short_description: Is it down, or is it me? GitHub, Cloudflare, OpenAI, Claude, Slack and 33 more status pages at a glance.
+description: "@CATALOG.md"
+changelog: "1.0.0: 38 services and your own status page, incident titles, alerts when a service goes down or comes back, the full list on the back screen, and your own order of services: hold the wheel to move one."
+screenshots:
+  - screenshots/front-1.png
+  - screenshots/front-2.png
+  - screenshots/front-3.png
+  - screenshots/front-4.png
+  - screenshots/front-5.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
