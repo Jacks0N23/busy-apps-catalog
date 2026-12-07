@@ -18,3 +18,8 @@ back_screenshots:
   - screenshots/back-4.png
   - screenshots/back-5.png
   - screenshots/back-6.png
+controls:
+  start: "Player 1's buzzer; press again to lock in the answer. Starts a game."
+  encoder: "Picks an answer. On the title screen, switches between Duel and Solo."
+  ok: "Player 2's buzzer; press again to lock in. Starts a game and confirms in the menu."
+  back: "Pauses the game with the host's menu; on the title screen, quits."
