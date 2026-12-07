@@ -6,6 +6,11 @@ sourcecode:
 category: productivity
 short_description: "A focus journal on the BUSY timer: start real BUSY sessions, see today's focus, your streak and a 26-week heatmap."
 description: "@CATALOG.md"
+controls:
+  start: "Start a BUSY session of the chosen length; the bar's own BUSY screen takes over"
+  encoder: "Turn: session length, 5 to 180 minutes. Press: next project"
+  ok: "Pick the next project for the session"
+  back: "Quit the app"
 changelog: "First release: starts native BUSY sessions, keeps a daily focus journal with goal, streak, projects and a half-year heatmap."
 screenshots:
   - screenshots/front-1.png
