@@ -6,6 +6,11 @@ sourcecode:
 category: info-feeds
 short_description: Will you see the northern lights tonight? Kp, darkness and clouds for your sky, and a living aurora wallpaper.
 description: "@CATALOG.md"
+controls:
+  start: "Read the aurora forecast again now"
+  encoder: "Turn: change the colors. Press: show or hide the forecast badge on the front"
+  ok: "Show or hide the forecast badge on the front display"
+  back: "Quit the app"
 changelog: "First release: animated aurora wallpaper with eight palettes, live Kp mood, and a tonight forecast with Kp, darkness, clouds and an alert."
 screenshots:
   - screenshots/front-1.png
@@ -18,3 +23,4 @@ screenshots:
 back_screenshots:
   - screenshots/back-1.png
   - screenshots/back-2.png
+
