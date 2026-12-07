@@ -6,6 +6,11 @@ sourcecode:
 category: dev-monitoring
 short_description: Is it down, or is it me? GitHub, Cloudflare, OpenAI, Claude, Slack and 33 more status pages at a glance.
 description: "@CATALOG.md"
+controls:
+  start: Checks every status page now
+  encoder: Goes through your services one by one; while one is picked up, moves it up or down the list
+  ok: Shows the incident title; press again to go back. Hold to pick a service up and reorder the list
+  back: Back to the overview, or quits the app. While moving a service, puts the old order back
 changelog: "1.0.0: 38 services and your own status page, incident titles, alerts when a service goes down or comes back, the full list on the back screen, and your own order of services: hold the wheel to move one."
 screenshots:
   - screenshots/front-1.png
