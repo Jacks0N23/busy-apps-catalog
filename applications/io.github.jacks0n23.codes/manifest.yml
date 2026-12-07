@@ -6,6 +6,11 @@ sourcecode:
 category: utilities
 short_description: "Your 2FA codes on your desk: TOTP for up to six accounts, hidden until you press OK. Offline, with a demo key to try."
 description: "@CATALOG.md"
+controls:
+  start: "Show the code, or hide it again"
+  encoder: "Turn: next or previous account, which hides the code. Press: show or hide the code"
+  ok: "Show the code, or hide it again"
+  back: "Hide the code, or quit the app"
 changelog: "First release: shows the 2FA codes of up to six accounts on the BUSY Bar, hidden until you press OK. Add your accounts on the bar's web page, or try the demo account first."
 screenshots:
   - screenshots/front-1.png
