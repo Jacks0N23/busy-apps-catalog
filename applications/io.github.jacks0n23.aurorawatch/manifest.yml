@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Jacks0N23/busybar-aurora-watch.git
-    commit_sha: 7a8747cf9d7290c941c26e32c907c363b8125fda
+    commit_sha: 931cf5d127ee91d9449a3db57c2081ce1d5a85dd
 category: info-feeds
 short_description: Will you see the northern lights tonight? Kp, darkness and clouds for your sky, and a living aurora wallpaper.
 description: "@CATALOG.md"
@@ -23,5 +23,6 @@ screenshots:
 back_screenshots:
   - screenshots/back-1.png
   - screenshots/back-2.png
+
 
 
