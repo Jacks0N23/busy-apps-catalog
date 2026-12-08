@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Jacks0N23/busybar-focus-inbox.git
-    commit_sha: ddc2685f10300c8d345dd37a71957b4d67fb1972
+    commit_sha: 671d1f7095fafc8755fcd9a053df1eacc1d401fd
 category: social
 short_description: "Notifications that wait for your break: start a focus session, messages are held, urgent ones break through."
 description: "@CATALOG.md"
