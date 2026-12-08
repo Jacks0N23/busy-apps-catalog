@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Jacks0N23/bardeck.git
-    commit_sha: 7be06a2985f20336c9642d5c56e39337f7030dc4
+    commit_sha: 8168c9ddbdd4ddc46f0a2ef2b7fbbc9f97fa97a8
 category: productivity
 short_description: "A macro deck on your bar: turn the wheel, press OK, it runs on your computer."
 description: |-
@@ -11,10 +11,11 @@ description: |-
   Needs the free Bar Deck companion (Node, no dependencies) running on your computer on the same network; setup is in the README. Your actions live in a file on your computer: the bar only sends an action's id, with a token, so nobody else on the network can make your computer run anything.
 changelog: "First release: pick an action with the wheel, OK runs it on your computer through the Bar Deck companion. Long action names, up to 40 characters, scroll on both displays."
 screenshots:
-  - screenshots/front-7.png
+  - screenshots/front-19.png
+  - screenshots/front-20.png
   - screenshots/front-8.png
-  - screenshots/front-9.png
   - screenshots/front-10.png
 back_screenshots:
-  - screenshots/back-1.png
+  - screenshots/back-5.png
   - screenshots/back-2.png
+  - screenshots/back-1.png
