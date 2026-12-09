@@ -1,0 +1,29 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/0xSoul24/football-match-tracker.git
+    commit_sha: b2e4b7699861270acb6b8c942a8d96ccda65a71f  # 1.0.0
+
+category: info-feeds
+
+short_description: Live football scores, match clock, goals, cards, subs and match phases from your leagues, with sound and LED alerts.
+
+description: "@README.md"
+
+controls:
+  encoder: Turn to browse AUTO and each match; rotation carries on 3 s after the last turn.
+  ok: "Pick the match on screen: it stays and is the only one that alerts. Pick AUTO to rotate again."
+  back: Skip the alerts playing, then leave browsing, then quit.
+
+changelog: |
+  First release: live scores, match clock and crests for up to six leagues, with goal, card, substitution, shootout and match phase alerts, sounds and LED. Demo and replay modes included.
+
+screenshots:
+  - screenshots/1.png
+  - screenshots/2.png
+  - screenshots/3.png
+  - screenshots/4.png
+  - screenshots/5.png
+  - screenshots/6.png
+  - screenshots/7.png
+  - screenshots/8.png
