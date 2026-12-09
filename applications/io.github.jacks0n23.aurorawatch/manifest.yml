@@ -1,0 +1,28 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Jacks0N23/busybar-aurora-watch.git
+    commit_sha: 931cf5d127ee91d9449a3db57c2081ce1d5a85dd
+category: info-feeds
+short_description: Will you see the northern lights tonight? Kp, darkness and clouds for your sky, and a living aurora wallpaper.
+description: "@CATALOG.md"
+controls:
+  start: "Read the aurora forecast again now"
+  encoder: "Turn: change the colors. Press: show or hide the forecast badge on the front"
+  ok: "Show or hide the forecast badge on the front display"
+  back: "Quit the app"
+changelog: "First release: animated aurora wallpaper with eight palettes, live Kp mood, and a tonight forecast with Kp, darkness, clouds and an alert."
+screenshots:
+  - screenshots/front-1.png
+  - screenshots/front-2.png
+  - screenshots/front-3.png
+  - screenshots/front-4.png
+  - screenshots/front-5.png
+  - screenshots/front-6.png
+  - screenshots/front-7.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
+
+
+
